@@ -1,0 +1,4 @@
+name: "sauter_fase_2"
+description: "Agente raiz que orquestra o fluxo: envio direto ao N8N → análise final."
+model: "gemini-2.0-flash"
+instruction: "Este agente recebe o conteúdo CSV como string, envia diretamente ao N8N e inicia a análise interativa com a resposta."
