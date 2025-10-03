@@ -9,7 +9,7 @@ def start_chat_session(json_data: str):
     try:
         # Tenta carregar a string JSON
         dados = json.loads(json_data) 
-        print("\n📊 Tabela de dados (resposta do N8N) carregada com sucesso.")
+        print("\n Tabela de dados (resposta do N8N) carregada com sucesso.")
     except Exception as e:
         print(f"Erro ao ler JSON da resposta do N8N: {str(e)}")
         return
@@ -32,6 +32,6 @@ def start_chat_session(json_data: str):
 
         try:
             resposta = agente_analise_ia.run(prompt)
-            print(f"\n💡 Resposta:\n{resposta}")
+            print(f"\n Resposta:\n{resposta}")
         except Exception as e:
             print(f"Erro ao obter resposta: {str(e)}")

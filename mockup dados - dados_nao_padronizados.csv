@@ -1,0 +1,102 @@
+origem_id,nome_norm,sobrenome_norm,cargo_norm,email,empresa_norm,linkedin_url_norm
+1,Gustavo,Santos,Co-Founder,gustavo.santos65@yahoo.com,NEXTgen,https://linkedin.com/in/gustavosantos150
+2,Ricardo,Ribeiro,DEV Jr.,ricardo.ribeiro37@gmail.com,NEXTgen,https://linkedin.com/in/ricardoribeiro758
+3,Thiago,Barbosa,Analista de Dados,thiago.barbosa52@hotmail.com,DataCorp,https://linkedin.com/in/thiagobarbosa264
+4,Fernando,Pereira,DEV Jr.,fernando.pereira39@hotmail.com,DataCorp,https://linkedin.com/in/fernandopereira753
+5,Daniela,Carvalho,Co-Founder,daniela.carvalho43@empresa.com,SoftHouse,https://linkedin.com/in/danielacarvalho584
+6,Bruna,Santos,Estagiário,bruna.santos66@yahoo.com,Cyber-Tech,https://linkedin.com/in/brunasantos139
+7,Bruna,Costa,CTO,bruna.costa36@hotmail.com,Tech Plus,https://linkedin.com/in/brunacosta234
+8,Gustavo,Carvalho,Co-Founder,gustavo.carvalho53@yahoo.com,Cyber-Tech,https://linkedin.com/in/gustavocarvalho939
+9,Lucas,Costa,Gerente de Projetos,lucas.costa85@gmail.com,DataCorp,https://linkedin.com/in/lucascosta241
+10,Carlos,Gomes,Estagiário,carlos.gomes43@empresa.com,Cyber-Tech,https://linkedin.com/in/carlosgomes763
+11,Bruna,Carvalho,Co-Founder,bruna.carvalho53@yahoo.com,AlphaTech,https://linkedin.com/in/brunacarvalho120
+12,Fernanda,Santos,Gerente de Projetos,fernanda.santos51@hotmail.com,DevMasters,https://linkedin.com/in/fernandasantos966
+13,Carlos,Lima,Analista de Dados,carlos.lima50@gmail.com,DevMasters,https://linkedin.com/in/carloslima426
+14,Gustavo,Fernandes,DEV Jr.,gustavo.fernandes11@empresa.com,Info Way,https://linkedin.com/in/gustavofernandes146
+15,Fernando,Nunes,Estagiário,fernando.nunes82@hotmail.com,CodeLab,https://linkedin.com/in/fernandonunes567
+16,Rafael,Martins,Developer,rafael.martins78@gmail.com,CloudSys,https://linkedin.com/in/rafaelmartins394
+17,Gustavo,Costa,DEV Jr.,gustavo.costa18@empresa.com,SoftHouse,https://linkedin.com/in/gustavocosta169
+18,Pedro,Lima,CTO,pedro.lima54@empresa.com,CodeLab,https://linkedin.com/in/pedrolima656
+19,Ricardo,Silva,Estagiário,ricardo.silva72@hotmail.com,DataCorp,https://linkedin.com/in/ricardosilva544
+20,Fernanda,Lima,Analista de Dados,fernanda.lima75@yahoo.com,DevMasters,https://linkedin.com/in/fernandalima403
+21,Aline,Lima,Estagiário,aline.lima71@hotmail.com,Info Way,https://linkedin.com/in/alinelima464
+22,Fernando,Alves,Engenheiro de Software,fernando.alves74@empresa.com,NEXTgen,https://linkedin.com/in/fernandoalves164
+23,Fernando,Nunes,CTO,fernando.nunes71@yahoo.com,SoftHouse,https://linkedin.com/in/fernandonunes360
+24,Fernando,Carvalho,DEV Jr.,fernando.carvalho81@empresa.com,SoftHouse,https://linkedin.com/in/fernandocarvalho386
+25,Mariana,Martins,Estagiário,mariana.martins95@hotmail.com,Cyber-Tech,https://linkedin.com/in/marianamartins190
+26,Gustavo,Fernandes,Analista de Dados,gustavo.fernandes15@gmail.com,Tech Plus,https://linkedin.com/in/gustavofernandes888
+27,Lucas,Silva,Gerente de Projetos,lucas.silva57@hotmail.com,CloudSys,https://linkedin.com/in/lucassilva152
+28,Ana,Almeida,Engenheiro de Software,ana.almeida99@hotmail.com,SoftHouse,https://linkedin.com/in/anaalmeida917
+29,Ana,Mendes,Developer,ana.mendes68@yahoo.com,AlphaTech,https://linkedin.com/in/anamendes621
+30,Lucas,Costa,CTO,lucas.costa65@gmail.com,CloudSys,https://linkedin.com/in/lucascosta765
+31,Camila,Mendes,Engenheiro de Software,camila.mendes78@yahoo.com,SoftHouse,https://linkedin.com/in/camilamendes214
+32,Mariana,Fernandes,Estagiário,mariana.fernandes28@empresa.com,CloudSys,https://linkedin.com/in/marianafernandes183
+33,Ricardo,Pereira,Co-Founder,ricardo.pereira40@hotmail.com,Tech Plus,https://linkedin.com/in/ricardopereira476
+34,Larissa,Santos,Developer,larissa.santos97@empresa.com,Info Way,https://linkedin.com/in/larissasantos144
+35,Camila,Lima,Developer,camila.lima41@gmail.com,NEXTgen,https://linkedin.com/in/camilalima433
+36,Pedro,Costa,Analista de Dados,pedro.costa29@gmail.com,CodeLab,https://linkedin.com/in/pedrocosta573
+37,Eduardo,Fernandes,Engenheiro de Software,eduardo.fernandes68@yahoo.com,SoftHouse,https://linkedin.com/in/eduardofernandes329
+38,Fernanda,Silva,Co-Founder,fernanda.silva62@gmail.com,Cyber-Tech,https://linkedin.com/in/fernandasilva687
+39,Thiago,Gomes,Co-Founder,thiago.gomes61@gmail.com,CloudSys,https://linkedin.com/in/thiagogomes717
+40,Mariana,Ribeiro,Analista de Dados,mariana.ribeiro28@hotmail.com,Cyber-Tech,https://linkedin.com/in/marianaribeiro719
+41,Bruna,Fernandes,DEV Jr.,bruna.fernandes41@hotmail.com,CloudSys,https://linkedin.com/in/brunafernandes399
+42,Fernando,Fernandes,CTO,fernando.fernandes86@gmail.com,Info Way,https://linkedin.com/in/fernandofernandes104
+43,Mariana,Mendes,Analista de Dados,mariana.mendes99@gmail.com,SoftHouse,https://linkedin.com/in/marianamendes273
+44,Fernanda,Lima,CTO,fernanda.lima78@gmail.com,CloudSys,https://linkedin.com/in/fernandalima264
+45,Carlos,Costa,Analista de Dados,carlos.costa26@empresa.com,CodeLab,https://linkedin.com/in/carloscosta402
+46,Ricardo,Lima,CTO,ricardo.lima47@empresa.com,CloudSys,https://linkedin.com/in/ricardolima586
+47,Juliana,Barbosa,CTO,juliana.barbosa55@gmail.com,Cyber-Tech,https://linkedin.com/in/julianabarbosa397
+48,Larissa,Pereira,Gerente de Projetos,larissa.pereira15@gmail.com,SoftHouse,https://linkedin.com/in/larissapereira809
+49,Gustavo,Martins,Analista de Dados,gustavo.martins69@hotmail.com,DataCorp,https://linkedin.com/in/gustavomartins876
+50,Gustavo,Santos,Co-Founder,gustavo.santos65@yahoo.com,NEXTgen,https://linkedin.com/in/gustavosantos150
+51,Ricardo,Ribeiro,DEV Jr.,ricardo.ribeiro37@gmail.com,NEXTgen,https://linkedin.com/in/ricardoribeiro758
+52,Thiago,Barbosa,Analista de Dados,thiago.barbosa52@hotmail.com,DataCorp,https://linkedin.com/in/thiagobarbosa264
+53,Fernando,Pereira,DEV Jr.,fernando.pereira39@hotmail.com,DataCorp,https://linkedin.com/in/fernandopereira753
+54,Daniela,Carvalho,Co-Founder,daniela.carvalho43@empresa.com,SoftHouse,https://linkedin.com/in/danielacarvalho584
+55,Bruna,Santos,Estagiário,bruna.santos66@yahoo.com,Cyber-Tech,https://linkedin.com/in/brunasantos139
+56,Bruna,Costa,CTO,bruna.costa36@hotmail.com,Tech Plus,https://linkedin.com/in/brunacosta234
+57,Gustavo,Carvalho,Co-Founder,gustavo.carvalho53@yahoo.com,Cyber-Tech,https://linkedin.com/in/gustavocarvalho939
+58,Lucas,Costa,Gerente de Projetos,lucas.costa85@gmail.com,DataCorp,https://linkedin.com/in/lucascosta241
+59,Carlos,Gomes,Estagiário,carlos.gomes43@empresa.com,Cyber-Tech,https://linkedin.com/in/carlosgomes763
+60,Fernanda,Santos,Gerente de Projetos,fernanda.santos51@hotmail.com,DevMasters,https://linkedin.com/in/fernandasantos966
+61,helena,souza,DEV jr.,helena.souza93@empresa.com,tech plus,https://linkedin.com/in/helenasouza549
+62,daniela,Mendes,CO-FOUNDER,daniela.mendes64@hotmail.com,inovaWEB,https://linkedin.com/in/danielamendes796
+63,patrícia,rocha,DEV jr.,patrícia.rocha41@gmail.com,inovaWEB,https://linkedin.com/in/patríciarocha641
+64,Bruno,Ribeiro,estagiário,bruno.ribeiro65@empresa.com,SoftHouse,https://linkedin.com/in/brunoribeiro830
+65,daniela,pereira,DEV jr.,daniela.pereira8@yahoo.com,DATAcorp,https://linkedin.com/in/danielapereira865
+66,camila,santos,estagiário,camila.santos16@yahoo.com,SoftHouse,https://linkedin.com/in/camilasantos594
+67,helena,Dias,developer,helena.dias24@gmail.com,DATAcorp,https://linkedin.com/in/helenadias14
+68,RAFAEL,fernandes,engenheiro de software,rafael.fernandes5@yahoo.com,appforge,https://linkedin.com/in/rafaelfernandes108
+69,patrícia,Mendes,CTO,patrícia.mendes46@yahoo.com,CodeWORKS,https://linkedin.com/in/patríciamendes566
+70,helena,COSTA,estagiário,helena.costa20@yahoo.com,appforge,https://linkedin.com/in/helenacosta21
+71,GUSTAVO,MARTINS,QA tester,gustavo.martins79@yahoo.com,CYBER-tech,https://linkedin.com/in/gustavomartins79
+72,João,ALMEIDA,programadora,joão.almeida91@hotmail.com,inovaWEB,https://linkedin.com/in/joãoalmeida979
+73,patrícia,LIMA,engenheiro de software,patrícia.lima27@yahoo.com,DATAcorp,https://linkedin.com/in/patrícialima834
+74,IGOR,Mendes,DEV jr.,igor.mendes15@yahoo.com,appforge,https://linkedin.com/in/igormendes791
+75,GUSTAVO,Ribeiro,programadora,gustavo.ribeiro29@yahoo.com,inovaWEB,https://linkedin.com/in/gustavoribeiro715
+76,Bruno,COSTA,estagiário,bruno.costa27@yahoo.com,info way,https://linkedin.com/in/brunocosta311
+77,patrícia,fernandes,CTO,patrícia.fernandes57@gmail.com,info way,https://linkedin.com/in/patríciafernandes14
+78,daniela,LIMA,CO-FOUNDER,daniela.lima45@hotmail.com,tech plus,https://linkedin.com/in/danielalima969
+79,RAFAEL,santos,CTO,rafael.santos18@gmail.com,tech plus,https://linkedin.com/in/rafaelsantos816
+80,Lucas,Ribeiro,estagiário,lucas.ribeiro11@gmail.com,cloudsys,https://linkedin.com/in/lucasribeiro835
+81,Bruno,souza,Gerente de projetos,bruno.souza57@empresa.com,CYBER-tech,https://linkedin.com/in/brunosouza486
+82,helena,gomes,developer,helena.gomes96@hotmail.com,info way,https://linkedin.com/in/helenagomes477
+83,helena,LIMA,CO-FOUNDER,helena.lima27@corp.org,DATAcorp,https://linkedin.com/in/helenalima234
+84,fernanda,ALMEIDA,analista de dados,fernanda.almeida3@empresa.com,appforge,https://linkedin.com/in/fernandaalmeida743
+85,Bruno,pereira,analista de dados,bruno.pereira58@gmail.com,inovaWEB,https://linkedin.com/in/brunopereira988
+86,patrícia,Mendes,CO-FOUNDER,patrícia.mendes36@corp.org,DATAcorp,https://linkedin.com/in/patríciamendes457
+87,thiago,ALMEIDA,analista de dados,thiago.almeida29@hotmail.com,cloudsys,https://linkedin.com/in/thiagoalmeida649
+88,GUSTAVO,carvalho,analista de dados,gustavo.carvalho39@yahoo.com,CYBER-tech,https://linkedin.com/in/gustavocarvalho802
+89,camila,pereira,engenheiro de software,camila.pereira61@yahoo.com,NEXTgen,https://linkedin.com/in/camilapereira713
+90,João,LIMA,DEV jr.,joão.lima86@empresa.com,SoftHouse,https://linkedin.com/in/joãolima571
+91,daniela,fernandes,CTO,daniela.fernandes18@gmail.com,tech plus,https://linkedin.com/in/danielafernandes148
+92,GUSTAVO,fernandes,estagiário,gustavo.fernandes55@yahoo.com,DATAcorp,https://linkedin.com/in/gustavofernandes434
+93,Lucas,nunes,CTO,lucas.nunes88@gmail.com,SoftHouse,https://linkedin.com/in/lucasnunes192
+94,João,Mendes,CO-FOUNDER,joão.mendes20@hotmail.com,SoftHouse,https://linkedin.com/in/joãomendes471
+95,MARIANA,ALVES,developer,mariana.alves21@hotmail.com,NEXTgen,https://linkedin.com/in/marianaalves996
+96,ana,MARTINS,analista de dados,ana.martins12@hotmail.com,info way,https://linkedin.com/in/anamartins465
+97,camila,Ribeiro,Gerente de projetos,camila.ribeiro54@hotmail.com,SoftHouse,https://linkedin.com/in/camilaribeiro47
+98,Bruno,souza,estagiário,bruno.souza47@yahoo.com,inovaWEB,https://linkedin.com/in/brunosouza541
+99,EduARDo,MARTINS,QA tester,eduardo.martins49@corp.org,inovaWEB,https://linkedin.com/in/eduardomartins595
+100,Larissa,Ribeiro,CTO,larissa.ribeiro24@corp.org,appforge,https://linkedin.com/in/larissaribeiro133
+101,antonio,Ribeiro,CTO,,appforge,https://linkedin.com/in/larissaribeiro133
